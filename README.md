@@ -1,4 +1,4 @@
-# 🛡️ CyberArsenal — Open Source Security Tools Platform
+# CyberArsenal: Open Source Security Tools Platform
 
 > The definitive collection of open-source cybersecurity tools, organized and searchable.
 
@@ -9,21 +9,21 @@
 
 ---
 
-## 🔍 What is CyberArsenal?
+## What is CyberArsenal?
 
-**CyberArsenal** is a professional, searchable reference platform featuring 60+ open-source cybersecurity tools across 12 categories — built for security professionals, pentesters, researchers, and CTF players.
+**CyberArsenal** is a professional, searchable reference platform featuring 60+ open-source cybersecurity tools across 12 categories, built for security professionals, pentesters, researchers, and CTF players.
 
-### ✨ Features
-- ⚡ **Instant search** across tool names, descriptions, and tags
-- 🗂️ **12 categories** — Network, Web App, Exploitation, Forensics, Malware Analysis, OSINT, Password, Wireless, Reverse Engineering, Cloud/Container, Social Engineering, Cryptography
-- 🔗 **Direct links** to GitHub repos and official docs for every tool
-- 📱 **Fully responsive** — works on desktop and mobile
-- 🎨 **Professional dark UI** with terminal-inspired cyber aesthetic
-- ⚡ **Zero dependencies** — pure HTML/CSS/JS, no frameworks needed
+### Features
+- **Instant search** across tool names, descriptions, and tags
+- **12 categories**: Network, Web App, Exploitation, Forensics, Malware Analysis, OSINT, Password, Wireless, Reverse Engineering, Cloud/Container, Social Engineering, Cryptography
+- **Direct links** to GitHub repos and official docs for every tool
+- **Fully responsive**: works on desktop and mobile
+- **Professional dark UI** with terminal-inspired cyber aesthetic
+- **Zero dependencies**: pure HTML/CSS/JS, no frameworks needed
 
 ---
 
-## 🛠️ Tool Categories
+## Tool Categories
 
 | Category | Count | Tools Include |
 |---|---|---|
@@ -42,7 +42,7 @@
 
 ---
 
-## 🚀 Deploy to GitHub Pages
+## Deploy to GitHub Pages
 
 1. **Fork or clone** this repository
 2. Go to **Settings → Pages**
@@ -51,7 +51,7 @@
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 CyberArsenal/
@@ -63,7 +63,7 @@ CyberArsenal/
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Want to add a tool? Open a PR!
 
@@ -84,7 +84,7 @@ Want to add a tool? Open a PR!
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This platform is for **educational and authorized security testing purposes only**.  
 Always obtain proper authorization before testing any system.  
@@ -92,12 +92,8 @@ The maintainers are not responsible for misuse of any listed tools.
 
 ---
 
-## 👤 Author
+## Author
 
 **SiteQ8**  
 📧 [site@hotmail.com](mailto:site@hotmail.com)  
 🐙 [github.com/SiteQ8](https://github.com/SiteQ8)
-
----
-
-<p align="center">Built with ❤️ for the global security community</p>
