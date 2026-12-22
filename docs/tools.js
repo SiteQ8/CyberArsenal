@@ -38,7 +38,7 @@ const SHELVES = [
     { name: 'Autopsy', what: 'Examines disks and recovers deleted files from a graphical interface built on The Sleuth Kit.', site: 'https://www.autopsy.com', code: 'https://github.com/sleuthkit/autopsy', lang: 'Java', tags: 'disk recovery timeline artifacts' },
     { name: 'Volatility 3', what: 'Reads an image of the memory and lists the processes, connections and other traces in it.', site: 'https://volatility3.readthedocs.io', code: 'https://github.com/volatilityfoundation/volatility3', lang: 'Python', tags: 'memory RAM artifacts Windows' },
     { name: 'The Sleuth Kit', what: 'Command-line tools that examine disk images, partitions and file systems.', site: 'https://www.sleuthkit.org', code: 'https://github.com/sleuthkit/sleuthkit', lang: 'C', tags: 'disk image filesystem CLI recovery' },
-    { name: 'ExifTool', what: 'Reads and edits the metadata inside pictures, documents, audio and video.', site: 'https://exiftool.org', code: 'https://github.com/exiftool/exiftool', lang: 'Perl', tags: 'metadata EXIF image steganography' },
+    { name: 'ExifTool', what: 'Reads and edits the metadata inside pictures, documents, audio and video.', site: 'https://exiftool.org', code: 'https://github.com/exiftool/exiftool', lang: 'Perl', tags: 'metadata EXIF image photo location steganography' },
     { name: 'Binwalk', what: 'Finds and extracts the files inside a firmware image.', site: 'https://github.com/ReFirmLabs/binwalk', code: 'https://github.com/ReFirmLabs/binwalk', lang: 'Rust', tags: 'firmware binary extraction IoT' },
     { name: 'Foremost', what: 'Recovers files from a disk image by their headers and footers.', site: 'https://foremost.sourceforge.net', code: 'https://sourceforge.net/projects/foremost/files/foremost/', lang: 'C', tags: 'file recovery carving deleted headers' },
     { name: 'KAPE', what: 'Collects and processes the forensic traces of a Windows system in a short time. Free inside your own organisation, not for paid work.', site: 'https://www.kroll.com/en/services/cyber-risk/incident-response-litigation-support/kroll-artifact-parser-extractor-kape', closed: true, tags: 'triage IR collection artifacts' },
@@ -59,7 +59,7 @@ const SHELVES = [
     { name: 'SpiderFoot', what: 'Asks many public sources about a domain, an address or a name, and joins the answers.', site: 'https://github.com/smicallef/spiderfoot', code: 'https://github.com/smicallef/spiderfoot', lang: 'Python', tags: 'automated 200+ sources attack surface mapping' },
     { name: 'Shodan CLI', what: 'Asks the Shodan search engine about devices on the internet. It needs a Shodan key.', site: 'https://cli.shodan.io', code: 'https://github.com/achillean/shodan-python', lang: 'Python', tags: 'IoT search CVE banners' },
     { name: 'Subfinder', what: 'Finds subdomains from public sources without touching the target.', site: 'https://github.com/projectdiscovery/subfinder', code: 'https://github.com/projectdiscovery/subfinder', lang: 'Go', tags: 'subdomain passive DNS enumeration' },
-    { name: 'Amass', what: 'Maps what an organisation exposes: its names, addresses and network ranges.', site: 'https://github.com/owasp-amass/amass', code: 'https://github.com/owasp-amass/amass', lang: 'Go', tags: 'DNS ASN certificate attack surface' },
+    { name: 'Amass', what: 'Maps what an organisation exposes: its names, addresses and network ranges.', site: 'https://github.com/owasp-amass/amass', code: 'https://github.com/owasp-amass/amass', lang: 'Go', tags: 'DNS subdomain ASN certificate attack surface' },
   ] },
   { id: 'password', name: 'Passwords', tools: [
     { name: 'Hashcat', what: 'Tests passwords against a hash on the graphics card, for hundreds of kinds of hash.', site: 'https://hashcat.net', code: 'https://github.com/hashcat/hashcat', lang: 'C', tags: 'GPU cracking hashes wordlist' },
@@ -80,7 +80,7 @@ const SHELVES = [
     { name: 'x64dbg', what: 'Debugs 32-bit and 64-bit Windows programs.', site: 'https://x64dbg.com', code: 'https://github.com/x64dbg/x64dbg', lang: 'C++', tags: 'debugger Windows x64 plugins' },
     { name: 'Binary Ninja', what: 'Disassembles and decompiles programs, with an interface for scripts. A commercial product with a free edition.', site: 'https://binary.ninja', closed: true, tags: 'decompiler IL API binary' },
     { name: 'angr', what: 'Explores the paths a program can take, from Python.', site: 'https://angr.io', code: 'https://github.com/angr/angr', lang: 'Python', tags: 'symbolic exec static dynamic Python' },
-    { name: 'Frida', what: 'Runs your own scripts inside a program while it works, on phones and computers.', site: 'https://frida.re', code: 'https://github.com/frida/frida', lang: 'C and Vala', tags: 'dynamic instrumentation hooking mobile' },
+    { name: 'Frida', what: 'Runs your own scripts inside a program while it works, on phones and computers.', site: 'https://frida.re', code: 'https://github.com/frida/frida', lang: 'C and Vala', tags: 'dynamic instrumentation hooking mobile Android iOS' },
     { name: 'Rizin', what: 'Disassembles and debugs programs. It is a fork of radare2 that puts ease of use first.', site: 'https://rizin.re', code: 'https://github.com/rizinorg/rizin', lang: 'C', tags: 'disassembler debugger UNIX fork' },
   ] },
   { id: 'cloud', name: 'Cloud and containers', tools: [

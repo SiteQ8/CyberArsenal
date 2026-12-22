@@ -19,16 +19,16 @@ Open [siteq8.github.io/CyberArsenal](https://siteq8.github.io/CyberArsenal/), or
 
 ## What is on the shelf
 
-| Kind | Tools | |
+| Kind | Tools | Some of them |
 |---|---|---|
-| Network | 10 | Nmap, Wireshark, Zeek, Suricata, OpenVAS and others |
-| Web applications | 10 | ZAP, sqlmap, Nuclei, ffuf and others |
-| Exploitation | 7 | Metasploit Framework, Impacket, SearchSploit and others |
-| Forensics | 7 | Autopsy, Volatility 3, The Sleuth Kit, ExifTool and others |
-| Malware analysis | 7 | YARA, Ghidra, radare2, REMnux and others |
-| OSINT | 7 | theHarvester, SpiderFoot, Amass, Subfinder and others |
-| Passwords | 6 | Hashcat, John the Ripper, Hydra, SecLists and others |
-| Wireless | 5 | Aircrack-ng, Kismet, bettercap and others |
+| Network | 10 | Nmap, Wireshark, Zeek, Suricata, OpenVAS |
+| Web applications | 10 | ZAP, sqlmap, Nuclei, ffuf |
+| Exploitation | 7 | Metasploit Framework, Impacket, SearchSploit |
+| Forensics | 7 | Autopsy, Volatility 3, The Sleuth Kit, ExifTool |
+| Malware analysis | 7 | YARA, Ghidra, radare2, REMnux |
+| OSINT | 7 | theHarvester, SpiderFoot, Amass, Subfinder |
+| Passwords | 6 | Hashcat, John the Ripper, Hydra, SecLists |
+| Wireless | 5 | Aircrack-ng, Kismet, bettercap |
 | Reverse engineering | 5 | x64dbg, Frida, angr, Rizin, Binary Ninja |
 | Cloud and containers | 5 | Trivy, Falco, Prowler, ScoutSuite, kube-bench |
 | Social engineering | 3 | Gophish, Social-Engineer Toolkit, Evilginx |
@@ -38,13 +38,18 @@ Almost all of them publish their source. Four do not and are marked: KAPE, PEvie
 
 ## Adding a tool
 
-The list is in `docs/tools.js`, one tool to a line under its kind. Copy a line, change it, and send a pull request:
+The list is in `docs/tools.js`, one tool to a line under its kind. Copy a line, change it, and send a pull request. Written out, a line looks like this:
 
 ```js
-{ name: 'Zeek', what: 'Watches a network and writes structured logs of its connections, name lookups and files.', site: 'https://zeek.org', code: 'https://github.com/zeek/zeek', lang: 'C++', tags: 'traffic analysis IDS logging NIDS' },
+{ name: 'Zeek',
+  what: 'Watches a network and writes structured logs of its connections.',
+  site: 'https://zeek.org',
+  code: 'https://github.com/zeek/zeek',
+  lang: 'C++',
+  tags: 'traffic analysis IDS logging NIDS' },
 ```
 
-`what` is one plain sentence that says what the tool does. Add `archived: true` when its authors have closed the project, and use `closed: true` in place of `code` and `lang` when the source is not published.
+`what` is one plain sentence that says what the tool does. Add `archived: true` when its authors have closed the project, and use `closed: true` in place of `code` and `lang` when the source is not published. `tags` holds the other words people search with, and `node --test` checks that the search still finds what it should.
 
 ## Before you use them
 

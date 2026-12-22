@@ -141,6 +141,7 @@ mark { background: var(--accent); color: var(--book-ink); }
   </div>
 </footer>
 <script src="tools.js"></script>
+<script src="search.js"></script>
 <script>
 const field = document.getElementById('find');
 const shelf = document.getElementById('shelf');
@@ -150,17 +151,7 @@ const total = SHELVES.reduce((n, s) => n + s.tools.length, 0);
 
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 /* escapes a text and marks the words that were searched for */
-function hit(text, q) {
-  if (!q) return esc(text);
-  const low = text.toLowerCase();
-  let out = '';
-  let from = 0;
-  for (let at = low.indexOf(q); at >= 0; at = low.indexOf(q, from)) {
-    out += `${esc(text.slice(from, at))}<mark>${esc(text.slice(at, at + q.length))}</mark>`;
-    from = at + q.length;
-  }
-  return out + esc(text.slice(from));
-}
+const hit = (text, q) => pieces(q, text).map(([t, on]) => (on ? `<mark>${esc(t)}</mark>` : esc(t))).join('');
 
 shelf.insertAdjacentHTML('beforeend', SHELVES.map((s) => `<label class="book" style="--n: ${s.tools.length}"><input type="radio" name="shelf" value="${s.id}"><span>${s.name} <i>${s.tools.length}</i></span></label>`).join('')
   + `<label class="book all"><input type="radio" name="shelf" value="" checked><span>All of them <i>${total}</i></span></label>`);
@@ -168,16 +159,16 @@ shelf.insertAdjacentHTML('beforeend', SHELVES.map((s) => `<label class="book" st
 const tool = (t, q) => `<li><h3>${hit(t.name, q)}</h3><p>${hit(t.what, q)}</p><div class="go"><a href="${esc(t.site)}" rel="noopener">Website<span class="sr"> of ${esc(t.name)}</span></a>${t.code ? `<a href="${esc(t.code)}" rel="noopener">${t.lang === 'Text' ? 'Files on GitHub' : `Code in ${esc(t.lang)}`}<span class="sr">, ${esc(t.name)}</span></a>` : ''}${t.archived ? '<span class="aside">Archived by its authors</span>' : ''}${t.closed ? '<span class="aside">Source not published</span>' : ''}</div></li>`;
 
 function draw() {
-  const q = field.value.trim().toLowerCase();
+  const q = field.value.trim();
   const only = shelf.querySelector(':checked').value;
   const found = SHELVES.filter((s) => !only || s.id === only)
-    .map((s) => ({ ...s, tools: s.tools.filter((t) => `${t.name} ${t.what} ${t.tags} ${t.lang || ''}`.toLowerCase().includes(q)) })).filter((s) => s.tools.length);
+    .map((s) => ({ ...s, tools: s.tools.filter((t) => finds(q, entry(t, s))) })).filter((s) => s.tools.length);
   const n = found.reduce((a, s) => a + s.tools.length, 0);
   const where = only ? ` on the ${SHELVES.find((s) => s.id === only).name} shelf` : '';
   count.textContent = n === total ? `${total} tools of ${SHELVES.length} kinds`
     : n ? `${n} ${n === 1 ? 'tool' : 'tools'}${where}`
     : only ? `No tool${where} matches your search. Take the leaning book to search every shelf.`
-    : 'No tool matches your search. Try one shorter word.';
+    : 'No tool matches your search. Try fewer words.';
   list.innerHTML = found.map((s) => `<section class="rack" id="${s.id}"><h2>${s.name}</h2><ul class="tools">${s.tools.map((t) => tool(t, q)).join('')}</ul></section>`).join('');
 }
 
