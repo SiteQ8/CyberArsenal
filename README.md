@@ -1,99 +1,99 @@
-# CyberArsenal: Open Source Security Tools Platform
+<!-- logo -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
+    <img src="docs/about/logo.svg" height="84" alt="CyberArsenal">
+  </picture>
+</p>
+<!-- /logo -->
 
-> The definitive collection of open-source cybersecurity tools, organized and searchable.
+# CyberArsenal
 
-[![GitHub Pages](https://img.shields.io/badge/Live-GitHub%20Pages-00ffe7?style=flat-square&logo=github)](https://siteq8.github.io/CyberArsenal)
-[![Tools](https://img.shields.io/badge/Tools-60%2B-00ff88?style=flat-square)]()
-[![Categories](https://img.shields.io/badge/Categories-12-b06bff?style=flat-square)]()
-[![License](https://img.shields.io/badge/License-MIT-ffd966?style=flat-square)]()
+An index of 77 security tools sorted by what they are for, with one line on what each tool does and links to its site and its code.
 
----
+[![The page: a shelf of twelve books, one for each kind of tool, and the first tools under it](docs/about/shot-en.webp)](https://siteq8.github.io/CyberArsenal/)
 
-## What is CyberArsenal?
+## How to use it
 
-**CyberArsenal** is a professional, searchable reference platform featuring 60+ open-source cybersecurity tools across 12 categories, built for security professionals, pentesters, researchers, and CTF players.
+Open [siteq8.github.io/CyberArsenal](https://siteq8.github.io/CyberArsenal/), or clone the repository and open `docs/index.html`. Take a book from the shelf to see one kind of tool, or search by name or by purpose, such as `packets` or `Kubernetes`. The leaning book brings back all of them.
 
-### Features
-- **Instant search** across tool names, descriptions, and tags
-- **12 categories**: Network, Web App, Exploitation, Forensics, Malware Analysis, OSINT, Password, Wireless, Reverse Engineering, Cloud/Container, Social Engineering, Cryptography
-- **Direct links** to GitHub repos and official docs for every tool
-- **Fully responsive**: works on desktop and mobile
-- **Professional dark UI** with terminal-inspired cyber aesthetic
-- **Zero dependencies**: pure HTML/CSS/JS, no frameworks needed
+## What is on the shelf
 
----
-
-## Tool Categories
-
-| Category | Count | Tools Include |
+| Kind | Tools | |
 |---|---|---|
-| 🌐 Network | 10 | Nmap, Wireshark, Masscan, Suricata, OpenVAS... |
-| 🕷️ Web App | 10 | OWASP ZAP, SQLmap, Nuclei, ffuf, Gobuster... |
-| 💥 Exploitation | 7 | Metasploit, Empire, Impacket, RouterSploit... |
-| 🔬 Forensics | 7 | Autopsy, Volatility 3, Binwalk, ExifTool... |
-| 🦠 Malware Analysis | 7 | Ghidra, Cuckoo, YARA, Radare2, DiE... |
-| 🕵️ OSINT | 7 | theHarvester, SpiderFoot, Amass, Subfinder... |
-| 🔑 Password | 6 | Hashcat, John, Hydra, CrackMapExec, SecLists... |
-| 📡 Wireless | 5 | Aircrack-ng, Kismet, Wifite2, Bettercap... |
-| 🔧 Reverse Eng. | 5 | x64dbg, Ghidra, Frida, angr, Rizin... |
-| ☁️ Cloud/Container | 5 | Trivy, Falco, Prowler, ScoutSuite... |
-| 🎭 Social Eng. | 3 | SET, GoPhish, Evilginx2 |
-| 🔐 Cryptography | 5 | OpenSSL, CyberChef, GnuPG, Steghide... |
+| Network | 10 | Nmap, Wireshark, Zeek, Suricata, OpenVAS and others |
+| Web applications | 10 | ZAP, sqlmap, Nuclei, ffuf and others |
+| Exploitation | 7 | Metasploit Framework, Impacket, SearchSploit and others |
+| Forensics | 7 | Autopsy, Volatility 3, The Sleuth Kit, ExifTool and others |
+| Malware analysis | 7 | YARA, Ghidra, radare2, REMnux and others |
+| OSINT | 7 | theHarvester, SpiderFoot, Amass, Subfinder and others |
+| Passwords | 6 | Hashcat, John the Ripper, Hydra, SecLists and others |
+| Wireless | 5 | Aircrack-ng, Kismet, bettercap and others |
+| Reverse engineering | 5 | x64dbg, Frida, angr, Rizin, Binary Ninja |
+| Cloud and containers | 5 | Trivy, Falco, Prowler, ScoutSuite, kube-bench |
+| Social engineering | 3 | Gophish, Social-Engineer Toolkit, Evilginx |
+| Cryptography | 5 | OpenSSL, GnuPG, CyberChef, hashdeep, Steghide |
 
----
+Almost all of them publish their source. Four do not and are marked: KAPE, PEview, Maltego CE and Binary Ninja. Three are marked as archived by their authors: Empire, Cuckoo Sandbox and CrackMapExec.
 
-## Deploy to GitHub Pages
+## Adding a tool
 
-1. **Fork or clone** this repository
-2. Go to **Settings → Pages**
-3. Set source to **Deploy from a branch** → `main` → `/ (root)`
-4. Your site will be live at `https://siteq8.github.io/CyberArsenal`
+The list is in `docs/tools.js`, one tool to a line under its kind. Copy a line, change it, and send a pull request:
 
----
-
-## Project Structure
-
-```
-CyberArsenal/
-├── docs/
-├──────index.html        # Main platform (single-file app)
-├── README.md         # This file
-└── _config.yml       # GitHub Pages configuration
-```
-
----
-
-## Contributing
-
-Want to add a tool? Open a PR!
-
-1. Edit `index.html`
-2. Add your tool to the `TOOLS` array following the existing format:
 ```js
-{
-  name: "Tool Name",
-  cat: "category",        // network|web|exploit|forensics|malware|osint|password|wireless|reverse|cloud|social|crypto
-  desc: "Description...",
-  tags: ["tag1","tag2"],
-  lang: "Python",
-  stars: "1.2k",
-  github: "https://github.com/...",
-  url: "https://..."
-}
+{ name: 'Zeek', what: 'Watches a network and writes structured logs of its connections, name lookups and files.', site: 'https://zeek.org', code: 'https://github.com/zeek/zeek', lang: 'C++', tags: 'traffic analysis IDS logging NIDS' },
 ```
 
----
+`what` is one plain sentence that says what the tool does. Add `archived: true` when its authors have closed the project, and use `closed: true` in place of `code` and `lang` when the source is not published.
 
-## Disclaimer
+## Before you use them
 
-This platform is for **educational and authorized security testing purposes only**.  
-Always obtain proper authorization before testing any system.  
-The maintainers are not responsible for misuse of any listed tools.
+The index is for learning and for authorised work. Use the tools only on systems you own or have written permission to test: testing a system without permission is a crime in Kuwait and across the Gulf, whatever the intention. A tool in the index is not a recommendation.
 
----
+<!-- about -->
+## The author and the book
 
-## Author
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-**SiteQ8**  
-📧 [site@hotmail.com](mailto:site@hotmail.com)  
-🐙 [github.com/SiteQ8](https://github.com/SiteQ8)
+CyberArsenal is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When the authors of a tool archive their project the index says so beside it, and the book stops recommending it. It adds:
+
+- Tools that check the settings of cloud accounts and containers (chapter 8, Network and Cloud Security, Residency and Sovereignty)
+- Free tools for detecting intrusions and watching network traffic (chapter 19, Security Operations, Threat Intelligence and Incident Response)
+- Tools for examining disks, memory and malware (chapter 19, Security Operations, Threat Intelligence and Incident Response)
+- The tools of each specialism in one place, for someone choosing a path (chapter 21, People, Culture and Workforce)
+
+The [About page](https://siteq8.github.io/CyberArsenal/about/) shows where each of these lands in the book.
+
+<br clear="both">
+
+<div dir="rtl">
+
+## عن الأداة والكتاب
+
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+
+CyberArsenal فهرس لأدوات أمن المعلومات مرتبة بحسب استعمالها، ومع كل أداة سطر يقول ما تفعله ورابط إلى موقعها وشيفرتها.
+
+أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+
+تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+
+حين يغلق أصحاب أداة مشروعهم يكتب ذلك بجانبها في الفهرس، فلا يبقى الكتاب يوصي بها.
+
+- أدوات مجانية لكشف التسلل ومراقبة حركة الشبكة (الفصل 7، أمن الشبكات)
+- أدوات تفحص إعدادات السحابة والحاويات (الفصل 10، أمن الحوسبة السحابية)
+- أدوات فحص الأقراص والذاكرة والبرمجيات الخبيثة (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
+- أدوات كل تخصص مجتمعة في مكان واحد، لمن يختار مساره (الفصل 19، المسيرة المهنية في أمن المعلومات)
+
+في [صفحة عن الأداة](https://siteq8.github.io/CyberArsenal/about/ar/) موضع كل إضافة من فصول الكتاب.
+
+<br clear="both">
+
+</div>
+<!-- /about -->
+
+## License
+
+MIT, see [LICENSE](LICENSE). It covers the index, not the tools, which have their own licences. The font of the page is Alexandria, under the SIL Open Font License.
