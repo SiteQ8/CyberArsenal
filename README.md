@@ -57,7 +57,7 @@ The index is for learning and for authorised work. Use the tools only on systems
 
 CyberArsenal is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When the authors of a tool archive their project the index says so beside it, and the book stops recommending it. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The index says beside each tool when its authors have archived the project, so the book does not go on recommending something nobody maintains. It adds:
 
 - Tools that check the settings of cloud accounts and containers (chapter 8, Network and Cloud Security, Residency and Sovereignty)
 - Free tools for detecting intrusions and watching network traffic (chapter 19, Security Operations, Threat Intelligence and Incident Response)
@@ -80,7 +80,7 @@ The [About page](https://siteq8.github.io/CyberArsenal/about/) shows where each 
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-حين يغلق أصحاب أداة مشروعهم يكتب ذلك بجانبها في الفهرس، فلا يبقى الكتاب يوصي بها.
+لا يوصي الكتاب بأداة تركها أصحابها، لأن الفهرس يذكر بجانب كل أداة إن كان مشروعها قد توقف.
 
 - أدوات مجانية لكشف التسلل ومراقبة حركة الشبكة (الفصل 7، أمن الشبكات)
 - أدوات تفحص إعدادات السحابة والحاويات (الفصل 10، أمن الحوسبة السحابية)
