@@ -34,7 +34,7 @@ Open [siteq8.github.io/CyberArsenal](https://siteq8.github.io/CyberArsenal/), or
 | Social engineering | 3 | Gophish, Social-Engineer Toolkit, Evilginx |
 | Cryptography | 5 | OpenSSL, GnuPG, CyberChef, hashdeep, Steghide |
 
-Almost all of them publish their source. Four do not and are marked: KAPE, PEview, Maltego CE and Binary Ninja. Three are marked as archived by their authors: Empire, Cuckoo Sandbox and CrackMapExec.
+Almost all of them publish their source. Four do not and are marked: KAPE, PEview, Maltego Graph CE and Binary Ninja. Three are marked as archived by their authors: Empire, Cuckoo Sandbox and CrackMapExec. For each of them the line names the project that carries the work on. The list was last checked in December 2026.
 
 ## Adding a tool
 
