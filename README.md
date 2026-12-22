@@ -94,6 +94,6 @@ The [About page](https://siteq8.github.io/CyberArsenal/about/) shows where each 
 </div>
 <!-- /about -->
 
-## License
+## Licence
 
 MIT, see [LICENSE](LICENSE). It covers the index, not the tools, which have their own licences. The font of the page is Alexandria, under the SIL Open Font License.

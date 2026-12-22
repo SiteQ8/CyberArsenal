@@ -173,10 +173,12 @@ function draw() {
   const found = SHELVES.filter((s) => !only || s.id === only)
     .map((s) => ({ ...s, tools: s.tools.filter((t) => `${t.name} ${t.what} ${t.tags} ${t.lang || ''}`.toLowerCase().includes(q)) })).filter((s) => s.tools.length);
   const n = found.reduce((a, s) => a + s.tools.length, 0);
-  const where = only ? ` on the shelf for ${SHELVES.find((s) => s.id === only).name}` : '';
-  count.textContent = n === total ? `${total} tools of ${SHELVES.length} kinds` : `${n} ${n === 1 ? 'tool' : 'tools'}${where}`;
-  list.innerHTML = found.map((s) => `<section class="rack" id="${s.id}"><h2>${s.name}</h2><ul class="tools">${s.tools.map((t) => tool(t, q)).join('')}</ul></section>`).join('')
-    || '<p class="none">No tool here holds these words. Try the leaning book to search all the shelves, or a shorter word.</p>';
+  const where = only ? ` on the ${SHELVES.find((s) => s.id === only).name} shelf` : '';
+  count.textContent = n === total ? `${total} tools of ${SHELVES.length} kinds`
+    : n ? `${n} ${n === 1 ? 'tool' : 'tools'}${where}`
+    : only ? `No tool${where} matches your search. Take the leaning book to search every shelf.`
+    : 'No tool matches your search. Try one shorter word.';
+  list.innerHTML = found.map((s) => `<section class="rack" id="${s.id}"><h2>${s.name}</h2><ul class="tools">${s.tools.map((t) => tool(t, q)).join('')}</ul></section>`).join('');
 }
 
 field.addEventListener('input', draw);
