@@ -1,23 +1,22 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
-    <img src="docs/about/logo.svg" height="84" alt="CyberArsenal">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="docs/about/mark.svg" width="36" height="36" alt="" align="center"> CyberArsenal
 
-# CyberArsenal
+<!-- film -->
+![Ten seconds of the index: the word memory leaves one tool of 77, and deleted files leaves two](docs/about/flow.gif)
+
+Need a tool for a job? Search by the job.
+
+**[Open it](https://siteq8.github.io/CyberArsenal/)** | [How it works](https://siteq8.github.io/CyberArsenal/about/) | [بالعربية](#بالعربية)
+<!-- /film -->
 
 An index of 77 security tools sorted by what they are for, with one line on what each tool does and links to its site and its code.
 
-[![The page: a shelf of twelve books, one for each kind of tool, and the first tools under it](docs/about/shot-en.webp)](https://siteq8.github.io/CyberArsenal/)
+If this is your first security tool, start with [CyberSec Toolkit](https://github.com/SiteQ8/cybersec-toolkit) instead. It explains twenty tools, with three things to try first for each.
 
 ## How to use it
 
-Open [siteq8.github.io/CyberArsenal](https://siteq8.github.io/CyberArsenal/), or clone the repository and open `docs/index.html`. Take a book from the shelf to see one kind of tool, or search by name or by purpose, such as `packets` or `Kubernetes`. The leaning book brings back all of them.
+Say the job in the search field, such as `packets`, `deleted files` or `Kubernetes`, or type the name of a tool. Choose a kind from the list to see only its tools, and All kinds to bring back the whole index. To use the index without a connection, clone the repository and open `docs/index.html`.
 
-## What is on the shelf
+## What is in it
 
 | Kind | Tools | Some of them |
 |---|---|---|
@@ -56,43 +55,31 @@ The list is in `docs/tools.js`, one tool to a line under its kind. Copy a line, 
 The index is for learning and for authorised work. Use the tools only on systems you own or have written permission to test: testing a system without permission is a crime in Kuwait and across the Gulf, whatever the intention. A tool in the index is not a recommendation.
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-CyberArsenal is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+The workforce chapter of my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), sends students to capture the flag competitions, where breaking in is lawful. This index is where they find what to practise with.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The index says beside each tool when its authors have archived the project, so the book does not go on recommending something nobody maintains. It adds:
-
-- Tools that check the settings of cloud accounts and containers (chapter 8, Network and Cloud Security, Residency and Sovereignty)
-- Free tools for detecting intrusions and watching network traffic (chapter 19, Security Operations, Threat Intelligence and Incident Response)
-- Tools for examining disks, memory and malware (chapter 19, Security Operations, Threat Intelligence and Incident Response)
-- The tools of each specialism in one place, for someone choosing a path (chapter 21, People, Culture and Workforce)
-
-The [About page](https://siteq8.github.io/CyberArsenal/about/) shows where each of these lands in the book.
+CyberArsenal is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## بالعربية
 
-<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<!-- film-ar -->
+تبحث عن أداة؟ ابحث بالمهمة التي تريدها.
 
-&rlm;CyberArsenal فهرس لأدوات أمن المعلومات مرتبة بحسب استعمالها، ومع كل أداة سطر يقول ما تفعله ورابط إلى موقعها وشيفرتها.
+**[افتحها](https://siteq8.github.io/CyberArsenal/)** | [شرحها](https://siteq8.github.io/CyberArsenal/about/ar/)
+<!-- /film-ar -->
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+في فصل المسيرة المهنية من كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/) خريطة لتخصصات أمن المعلومات وتمرين على بناء مختبر في البيت، وفي هذا الفهرس ما يعمل به أهل كل تخصص.
 
-لا يوصي الكتاب بأداة تركها أصحابها، لأن الفهرس يذكر بجانب كل أداة إن كان مشروعها قد توقف.
-
-- أدوات مجانية لكشف التسلل ومراقبة حركة الشبكة (الفصل 7، أمن الشبكات)
-- أدوات تفحص إعدادات السحابة والحاويات (الفصل 10، أمن الحوسبة السحابية)
-- أدوات فحص الأقراص والذاكرة والبرمجيات الخبيثة (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
-- أدوات كل تخصص مجتمعة في مكان واحد، لمن يختار مساره (الفصل 19، المسيرة المهنية في أمن المعلومات)
-
-في [صفحة عن الأداة](https://siteq8.github.io/CyberArsenal/about/ar/) موضع كل إضافة من فصول الكتاب.
+&rlm;CyberArsenal من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 
@@ -101,4 +88,4 @@ The [About page](https://siteq8.github.io/CyberArsenal/about/) shows where each 
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). It covers the index, not the tools, which have their own licences. The font of the page is Alexandria, under the SIL Open Font License.
+MIT, see [LICENSE](LICENSE). It covers the index, not the tools, which have their own licences. The fonts of the pages are under the SIL Open Font License, see [OFL.txt](docs/about/fonts/OFL.txt).
